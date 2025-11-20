@@ -1,0 +1,6 @@
+Subject_ID,Age,Gender,Race,Visit_Date,Site_ID,Protocol_ID
+101,45,M,white,01/15/2024,001,ABB123
+101,45,male,White,2024-01-15,001,ABB123
+102,,F,Asian,2024-02-30,002,ABB123
+103,68,Female,black,03/10/2024,001,ABB123
+104,52,Male,Hispanic,2024/04/05,003,ABB123
